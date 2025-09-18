@@ -1,0 +1,6 @@
+# Ambientes virtuais
+venv/
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.sqlite
